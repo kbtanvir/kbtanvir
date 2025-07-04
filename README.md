@@ -1,5 +1,5 @@
 # 💫 About Me:
-😎 8 years of development experience<br>🔥 AI enthusiast <br>🤯 Forever excited about everything
+Full-stack engineer (5+ yrs) with deep backend expertise in Node.js, AWS, and distributed systems. Scaled SaaS apps to 30M+ req/year, cut infra costs by 60%, and led remote teams across US & Europe. Now focused on building and optimizing cloud-native backend systems for fast-growing startups.
 
 
 ## 🌐 Socials:
