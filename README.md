@@ -1,24 +1,21 @@
-# 💫 About Me:
-Full-stack engineer (5+ yrs) with deep backend expertise in Node.js, AWS, and distributed systems. Scaled SaaS apps to 30M+ req/year, cut infra costs by 60%, and led remote teams across US & Europe. Now focused on building and optimizing cloud-native backend systems for fast-growing startups.
+### Senior Full-Stack Engineer · AI Agents & Automation
 
+I've been shipping backends since before AI could write a line: 5+ years of Node.js, NestJS and AWS. Now I build agent pipelines for content, SEO, lead gen and my own dev work.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/tanvirio) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/kbtanvir) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/tanvirio) 
+**What I'm building**
+- **[Agentic Command Center](https://kbtanvir.dev/work/agentic-command-center/)**: my dev shop, run by AI agents. A builder agent builds each ticket, a reviewer passes it or bounces it with proof anyone can re-run, and there's a kill switch and a full trace.
+- **[Overnight SEO pipeline](https://kbtanvir.dev/work/seo-content-pipeline/)**: drop a site link before bed and review drafts in the morning. Keywords are clustered under pillar pages and each post is written for a buyer persona. Nothing publishes without a yes.
+- **[Automated Distribution Studio](https://kbtanvir.dev/products/distribution-studio/)**: raw gameplay in, finished Shorts out. Agents cut and caption, they can't approve anything, and a publisher schedules on YouTube once I approve.
+- **[Lead Hub](https://kbtanvir.dev/products/lead-hub/)** (prototype): leads from every source in one place, deduplicated and scored, served to agents over MCP.
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230167ff.svg?style=for-the-badge&logo=digitalOcean&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Chakra](https://img.shields.io/badge/chakra-%234ED1C5.svg?style=for-the-badge&logo=chakraui&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Insomnia](https://img.shields.io/badge/Insomnia-black?style=for-the-badge&logo=insomnia&logoColor=5849BE) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=kbtanvir&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=kbtanvir&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=kbtanvir&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+**Recent roles**: Tech Lead at Flowappz (contract) · Tech Lead at So-Me.Studio · Tech Lead at Pimjo · Full-Stack Engineer at GetOnNet
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=kbtanvir&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+**Client results**
+- Static.run: 200+ paid customers in the first month, and server costs down 35% after moving S3 to Cloudflare R2 and deploys to a VPS.
+- Lineicons: brought a one-time spike of 1M daily requests back down to 100K, on an Express + R2 CDN setup.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+**Own product**: [Moon Sling](https://play.google.com/store/apps/details?id=com.curvymechanics.moonsling), a physics puzzle game, shipped end to end. Live on Google Play.
 
----
-[![](https://visitcount.itsvg.in/api?id=kbtanvir&icon=0&color=0)](https://visitcount.itsvg.in)
+**Stack**: TypeScript, Node.js, NestJS, Express, Python · Next.js, React, Tailwind · PostgreSQL, Redis, MongoDB · AWS, Cloudflare R2, Docker, GitHub Actions · Claude Code multi-agent workflows, MCP servers, local models, human approval gates
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+[kbtanvir.dev](https://kbtanvir.dev) · [LinkedIn](https://linkedin.com/in/kbtanvir) · hello@kbtanvir.dev
