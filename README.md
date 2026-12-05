@@ -12,7 +12,7 @@ I've been shipping backends since before AI could write a line: 5+ years of Node
 
 **Client results**
 - Static.run: 200+ paid customers in the first month, and server costs down 35% after moving S3 to Cloudflare R2 and deploys to a VPS.
-- Lineicons: brought a one-time spike of 1M daily requests back down to 100K, on an Express + R2 CDN setup.
+- Lineicons: moved 100K+ daily requests off overloaded shared hosting onto an Express server with a Cloudflare R2 CDN.
 
 **Own product**: [Moon Sling](https://play.google.com/store/apps/details?id=com.curvymechanics.moonsling), a physics puzzle game, shipped end to end. Live on Google Play.
 
