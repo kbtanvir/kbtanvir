@@ -9,7 +9,9 @@ I've been shipping backends since before AI could write a line: 5+ years of Node
 - **[Lead Hub](https://kbtanvir.dev/products/lead-hub/)** (prototype): leads from every source in one place, deduplicated and scored, served to agents over MCP.
 
 
-**Games I published**: [Moon Sling](https://play.google.com/store/apps/details?id=com.curvymechanics.moonsling), a physics puzzle game, shipped end to end. Live on Google Play.
+**Games I published**, both live on Google Play:
+- [Moon Sling](https://play.google.com/store/apps/details?id=com.curvymechanics.moonsling), a physics puzzle game, shipped end to end.
+- [Head Bounce](https://play.google.com/store/apps/details?id=com.curvymechanics.headbounce), an endless runner: keep running and keep the ball bouncing off your head.
 
 **Stack**: TypeScript, Node.js, NestJS, Express, Python · Next.js, React, Tailwind · PostgreSQL, Redis, MongoDB · AWS, Cloudflare R2, Docker, GitHub Actions · Claude Code multi-agent workflows, MCP servers, local models, human approval gates
 
