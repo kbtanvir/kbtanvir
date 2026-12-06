@@ -5,8 +5,8 @@ I've been shipping backends since before AI could write a line: 5+ years of Node
 **What I'm building**
 - **[Agentic Command Center](https://kbtanvir.dev/work/agentic-command-center/)**: my dev shop, run by AI agents.  
 - **[Overnight SEO pipeline](https://kbtanvir.dev/work/seo-content-pipeline/)**: drop a site link before bed and review drafts in the morning.  
-- **[Automated Distribution Studio](https://kbtanvir.dev/products/distribution-studio/)**: raw gameplay in, finished Shorts out. 
-- **[Lead Hub](https://kbtanvir.dev/products/lead-hub/)** (prototype): leads from every source in one place, deduplicated and scored, served to agents over MCP.
+- **[Automated Distribution Studio](https://kbtanvir.dev/products/distribution-studio/)**: raw gameplay in, finished Shorts out and published through approval gate.
+- **[Lead Hub](https://kbtanvir.dev/products/lead-hub/)** Lead Hub (prototype in progress): every lead source in one place, scored and served to agents over MCP
 
 
 **Games I published**, both live on Google Play:
