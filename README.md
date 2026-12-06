@@ -3,9 +3,9 @@
 I've been shipping backends since before AI could write a line: 5+ years of Node.js, NestJS and AWS. 
 
 **What I'm building**
-- **[Agentic Command Center](https://kbtanvir.dev/work/agentic-command-center/)**: my dev shop, run by AI agents. A builder agent builds each ticket, a reviewer passes it or bounces it with proof anyone can re-run, and there's a kill switch and a full trace.
-- **[Overnight SEO pipeline](https://kbtanvir.dev/work/seo-content-pipeline/)**: drop a site link before bed and review drafts in the morning. Keywords are clustered under pillar pages and each post is written for a buyer persona. Nothing publishes without a yes.
-- **[Automated Distribution Studio](https://kbtanvir.dev/products/distribution-studio/)**: raw gameplay in, finished Shorts out. Agents cut and caption, they can't approve anything, and a publisher schedules on YouTube once I approve.
+- **[Agentic Command Center](https://kbtanvir.dev/work/agentic-command-center/)**: my dev shop, run by AI agents.  
+- **[Overnight SEO pipeline](https://kbtanvir.dev/work/seo-content-pipeline/)**: drop a site link before bed and review drafts in the morning.  
+- **[Automated Distribution Studio](https://kbtanvir.dev/products/distribution-studio/)**: raw gameplay in, finished Shorts out. 
 - **[Lead Hub](https://kbtanvir.dev/products/lead-hub/)** (prototype): leads from every source in one place, deduplicated and scored, served to agents over MCP.
 
 
