@@ -1,6 +1,6 @@
 ### Senior Full-Stack Engineer · AI Agents & Automation
 
-I've been shipping backends since before AI could write a line: 5+ years of Node.js, NestJS and AWS. 
+Backend engineer first: 5+ years of Node.js, NestJS and AWS in production. These days I also build the agent systems that run on top.
 
 **What I'm building**
 - **[Agentic Command Center](https://kbtanvir.dev/work/agentic-command-center/)**: run by AI agents, they do the heavy lifting, I do the reviews and merges.
